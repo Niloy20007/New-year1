@@ -1,0 +1,229 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>A Night Made Just for You | 2027</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Manrope:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- BACKGROUND MUSIC -->
+  <audio id="backgroundMusic" loop preload="auto">
+    <source src="assets/background-music.mp3" type="audio/mpeg">
+  </audio>
+
+  <!-- MUSIC CONTROL BUTTON -->
+  <button
+    id="musicToggle"
+    type="button"
+    style="
+      position: fixed;
+      top: 20px;
+      right: 20px;
+      z-index: 99999;
+      padding: 11px 17px;
+      border: 1px solid rgba(232, 197, 120, 0.55);
+      border-radius: 30px;
+      background: rgba(8, 15, 35, 0.78);
+      color: #f3d69a;
+      font-family: Manrope, sans-serif;
+      font-size: 11px;
+      letter-spacing: 1.5px;
+      cursor: pointer;
+      backdrop-filter: blur(10px);
+    "
+  >
+    ♫ MUSIC: OFF
+  </button>
+
+
+  <!-- WELCOME SCREEN -->
+  <section id="welcomeScreen" class="screen active">
+    <div id="stars"></div>
+    <div class="sky-glow"></div>
+    <div class="fireworks-container" id="fireworks"></div>
+    <div class="golden-particles" id="goldenParticles"></div>
+
+    <div class="welcome-content">
+      <div class="welcome-tag">✦ A SPECIAL NEW YEAR SURPRISE ✦</div>
+
+      <h1 class="welcome-title">
+        A Night Made <span>Just for You</span>
+      </h1>
+
+      <p class="welcome-subtitle">
+        Tonight, the sky has a beautiful surprise.
+      </p>
+
+      <div class="title-divider"><span></span>✧<span></span></div>
+
+      <button id="enterBtn" class="gold-button">
+        <span>Begin the surprise</span>
+        <span class="button-arrow">→</span>
+      </button>
+
+      <p class="welcome-footer">
+        NEW YEAR 2027 · A SKY FULL OF WISHES
+      </p>
+    </div>
+
+    <div class="bottom-glow"></div>
+  </section>
+
+
+  <!-- MESSAGE SCREEN -->
+  <section id="messageScreen" class="screen">
+    <div id="messageStars" class="message-stars"></div>
+    <div id="messageShootingStars" class="shooting-stars"></div>
+    <div id="messageParticles" class="message-particles"></div>
+    <div class="letter-glow"></div>
+
+    <div class="message-container">
+      <div class="letter-topline">✦ A LITTLE NOTE FOR YOU ✦</div>
+
+      <h2>A Message for You</h2>
+
+      <div class="message-card">
+        <span class="letter-corner letter-corner-tl"></span>
+        <span class="letter-corner letter-corner-tr"></span>
+        <span class="letter-corner letter-corner-bl"></span>
+        <span class="letter-corner letter-corner-br"></span>
+
+        <div class="letter-icon">✧</div>
+
+        <p>
+          ✨ May this New Year bring you endless happiness,
+          success and beautiful memories.
+        </p>
+
+        <p>
+          Stay focused and always believe in yourself.
+          Remember, your dreams need dedication and hard work,
+          so study first and never give up!
+        </p>
+
+        <p>
+          I wish that day come, Ekdin tmi DC hobe.
+          Then post kintu Noakhali te niba.
+          And I'll proudly tell my friends,
+          "Look, she's the DC of our district, Noakhali!
+          And she's my friend!" ❤️
+        </p>
+
+        <p>
+          I genuinely hope that day comes, and I get to see
+          you achieve everything you've worked so hard for.
+        </p>
+
+        <p>
+          Wishing you a wonderful year filled with new
+          opportunities, success and happiness.
+        </p>
+
+        <p class="letter-signoff">
+          Happy New Year 2027! 🎆❤️
+        </p>
+      </div>
+
+      <button id="nextBtn" class="gold-button">
+        Continue →
+      </button>
+    </div>
+  </section>
+
+
+  <!-- COUNTDOWN SCREEN -->
+  <section id="countdownScreen" class="screen">
+    <div class="countdown-stars" id="countdownStars"></div>
+
+    <div class="countdown-content">
+      <div class="countdown-tag">✦ THE MAGIC IS ALMOST HERE ✦</div>
+
+      <h2>Something Magical Begins</h2>
+
+      <div id="countdownNumber">10</div>
+
+      <p class="countdown-caption">
+        Get ready for a little magic...
+      </p>
+
+      <button id="startCountdownBtn" class="gold-button">
+        Start Countdown
+      </button>
+    </div>
+
+    <div id="flash"></div>
+  </section>
+
+
+  <!-- MAKE A WISH SCREEN -->
+  <section id="starWishesScreen" class="screen">
+    <div id="wishStars"></div>
+    <div id="wishShootingStars" class="shooting-stars"></div>
+    <div id="wishParticles" class="wish-particles"></div>
+    <div class="wish-nebula"></div>
+
+    <div class="wish-content">
+      <div class="wish-eyebrow">✦ A MOMENT OF MAGIC ✦</div>
+
+      <h2>Make a Wish</h2>
+
+      <p>
+        Close your eyes and let your brightest wish find its way.
+      </p>
+
+      <div class="wish-star-wrap">
+        <div class="wish-star-halo"></div>
+
+        <div class="wish-orbit orbit-one"></div>
+        <div class="wish-orbit orbit-two"></div>
+        <div class="wish-orbit orbit-three"></div>
+
+        <span class="wish-main-star">★</span>
+
+        <span class="wish-spark spark-one">✦</span>
+        <span class="wish-spark spark-two">✧</span>
+        <span class="wish-spark spark-three">✦</span>
+        <span class="wish-spark spark-four">✧</span>
+      </div>
+
+      <div class="wish-bottom-text">
+        May every little wish turn into something beautiful.
+      </div>
+
+      <button id="wishNextBtn" class="gold-button">
+        Watch the Magic in the Sky →
+      </button>
+    </div>
+  </section>
+
+
+  <!-- DRONE SHOW SCREEN -->
+  <section id="droneShowScreen" class="screen">
+    <canvas id="droneCanvas"></canvas>
+
+    <div class="drone-vignette"></div>
+
+    <div id="droneIntro">
+      <p>LOOK UP AT THE SKY</p>
+    </div>
+
+    <div id="sceneCaption"></div>
+    <div id="droneEnd"></div>
+  </section>
+
+
+  <!-- MAIN JAVASCRIPT -->
+  <script type="module" src="script.js"></script>
+
+</body>
+</html>
